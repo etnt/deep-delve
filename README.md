@@ -2,6 +2,8 @@
 
 A digging arcade game in one HTML file. Open `index.html` in a modern browser. No installation or internet connection is needed.
 
+Or play it [here](https://etnt.github.io/deep-delve/)
+
 ## Controls
 
 Move and dig with WASD or the arrow keys. Hold Space or Z near an enemy in front of you to inflate it. Keep holding to pop it. Release early to cancel.
